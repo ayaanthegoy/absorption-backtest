@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+.pytest_cache/
+data/
+work/
+results/
+data_*/
+data_*_work/
+data_*_results/
+logs/
+snapshots/

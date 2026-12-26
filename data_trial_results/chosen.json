@@ -1,0 +1,15 @@
+{
+ "chosen": {
+  "abs_pct": 95,
+  "target_r": 2.0,
+  "stop_buffer_atr": 0.25
+ },
+ "main": {
+  "abs_pct": 95,
+  "target_r": 2.0,
+  "stop_buffer_atr": 0.25
+ },
+ "code_hash": "0dfb572d9ec450dc",
+ "locked_at": "2026-12-25T02:07:11.551350+00:00",
+ "note": "no grid setting had enough development trades: chosen = main version"
+}
