@@ -38,7 +38,7 @@ paid indicators and settings are unknown, so this tests the idea, not the creato
 
 ## Setup (Windows PowerShell)
 ```powershell
-cd C:\Users\ayaan\absorption-backtest
+cd absorption-backtest
 py -3 -m venv .venv
 .\.venv\Scripts\Activate.ps1          # if blocked: Set-ExecutionPolicy -Scope CurrentUser RemoteSigned
 pip install -r requirements.txt
